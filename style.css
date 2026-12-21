@@ -1,64 +1,25 @@
 :root{--green:#2d6942;--gold:#f7cb60;--ink:#20362a;--muted:#66776d;--line:#dce7dd;--bg:#f5f8f3}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,Arial,sans-serif}header{background:linear-gradient(125deg,#245b38,var(--green));color:white;border-bottom:5px solid var(--gold)}.brand{max-width:1100px;margin:auto;padding:20px;display:flex;gap:16px;align-items:center}.logo{width:68px;height:68px;border-radius:14px;background:white;display:grid;place-items:center;font-size:34px}.brand small{letter-spacing:.08em;color:#fff2c7;font-weight:700}.brand h1{margin:0;font-size:clamp(23px,4vw,34px)}.brand p{margin:3px 0;color:#e5f2e7}nav{display:flex;justify-content:center;gap:8px;background:white;padding:10px;position:sticky;top:0;z-index:10;border-bottom:1px solid var(--line)}nav a{padding:10px 18px;text-decoration:none;color:var(--green);font-weight:700;border-radius:10px}nav a.active{background:var(--green);color:white}main{max-width:1100px;margin:25px auto;padding:0 16px;min-height:65vh}.panel{background:white;border:1px solid var(--line);border-radius:16px;padding:20px;margin:16px 0;box-shadow:0 6px 22px #1a4c260d}.row{display:flex;gap:12px;flex-wrap:wrap;align-items:end}.field{flex:1;min-width:180px}label{display:block;font-weight:700;margin-bottom:6px}input,select{width:100%;padding:12px;border:1px solid #bdcfc0;border-radius:10px;font:inherit}button{border:0;border-radius:10px;padding:12px 18px;background:var(--green);color:white;font:inherit;font-weight:700;cursor:pointer}button.secondary{background:#e7f1e5;color:var(--green)}.metrics,.fleet{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:15px 0}.metric,.bus{padding:14px;border:1px solid var(--line);border-radius:12px;background:#fbfdfb}.metric small,.bus small{display:block;color:var(--muted)}.metric strong{font-size:24px}.map{height:390px;border:1px solid var(--line);border-radius:13px;overflow:hidden}.status{padding:11px 13px;background:#fff5dd;border-radius:10px;color:#765814}.status.ok{background:#e9f3e7;color:#2b603d}.status.error{background:#fff0ef;color:#97372e}.hint{color:var(--muted);font-size:13px}.bus h3{margin:0 0 8px}.bus p{margin:5px 0}.hidden{display:none}footer{text-align:center;padding:20px;color:var(--muted);font-size:12px}@media(max-width:650px){.metrics,.fleet{grid-template-columns:repeat(2,1fr)}.map{height:330px}.panel{padding:14px}}@media(max-width:400px){.metrics,.fleet{grid-template-columns:1fr}}
-
-/* Amardeep Samrai header and logo sizing */
-.site-header .header-inner {
-  max-width: 1100px;
-  margin: auto;
-  padding: 14px 20px;
-  display: flex;
-  align-items: center;
-  gap: 16px;
-}
-
 .site-header .brand-logo {
-  width: 64px;
-  height: 64px;
-  max-width: 64px;
-  max-height: 64px;
-  flex: 0 0 64px;
+  width: 44px;
+  height: 44px;
+  max-width: 44px;
+  max-height: 44px;
+  flex: 0 0 44px;
   object-fit: contain;
-  padding: 5px;
+  padding: 3px;
   background: white;
-  border-radius: 12px;
-}
-
-.site-header .eyebrow {
-  letter-spacing: .08em;
-  color: #fff2c7;
-  font-weight: 700;
-  font-size: 12px;
-}
-
-.site-header h1 {
-  margin: 0;
-  font-size: clamp(23px, 4vw, 34px);
-  line-height: 1.2;
-}
-
-.site-header p {
-  margin: 3px 0 0;
-  color: #e5f2e7;
+  border-radius: 8px;
 }
 
 @media(max-width:480px) {
-  .site-header .header-inner {
-    padding: 12px 14px;
-    gap: 12px;
-  }
-
   .site-header .brand-logo {
-    width: 54px;
-    height: 54px;
-    max-width: 54px;
-    max-height: 54px;
-    flex-basis: 54px;
+    width: 40px;
+    height: 40px;
+    max-width: 40px;
+    max-height: 40px;
+    flex-basis: 40px;
   }
-
-  .site-header h1 {
-    font-size: 23px;
-  }
-
-  .site-header .eyebrow {
+}brow {
     font-size: 10px;
   }
 }
