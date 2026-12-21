@@ -75,3 +75,46 @@
     font-size: 9px;
   }
 }
+/* FINAL HEADER FIX - MATCH ORIGINAL TRACKER */
+
+header.site-header .header-inner {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  gap: 18px !important;
+  padding: 18px 22px !important;
+}
+
+header.site-header .brand-logo {
+  display: block !important;
+  width: 85px !important;
+  height: 85px !important;
+  min-width: 85px !important;
+  max-width: 85px !important;
+  flex: 0 0 85px !important;
+  object-fit: contain !important;
+  padding: 0 !important;
+  background: transparent !important;
+}
+
+header.site-header .header-inner > div {
+  min-width: 0;
+}
+
+@media(max-width:750px) {
+  header.site-header .brand-logo {
+    width: 64px !important;
+    height: 64px !important;
+    min-width: 64px !important;
+    max-width: 64px !important;
+    flex-basis: 64px !important;
+  }
+}
+
+@media(max-width:440px) {
+  header.site-header .header-inner {
+    padding: 14px !important;
+    gap: 14px !important;
+  }
+}
